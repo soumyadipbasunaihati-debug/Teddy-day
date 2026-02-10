@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Handlee&family=Sacramento&display=swap');
+
+*{
+ -webkit-tap-highlight-color: transparent;
+}
+
+body{
+ margin:0;
+ font-family:'Handlee', cursive;
+ background:linear-gradient(#ffe6f0,#fff);
+ text-align:center;
+ overflow-x:hidden;
+}
+
+h1,h2,h3{
+ font-family:'Sacramento', cursive;
+}
+
+.container{ padding:30px; }
+
+.teddy{ width:180px; }
+
+.btn{
+ display:inline-block;
+ margin:20px;
+ padding:12px 22px;
+ background:#ff69b4;
+ color:white;
+ text-decoration:none;
+ border-radius:25px;
+ font-size:18px;
+}
+
+.btn:active{
+ transform:scale(0.95);
+ background:#ff1493;
+}
+
+.input{
+ width:80%;
+ padding:10px;
+ margin:10px;
+ border-radius:20px;
+ border:1px solid pink;
+}
+
+.paper{
+ background:#fffaf0;
+ margin:25px;
+ padding:30px;
+ border-radius:20px;
+ box-shadow:0 0 25px rgba(0,0,0,0.15);
+ background-image:radial-gradient(#f5deb3 1px, transparent 1px);
+ background-size:18px 18px;
+}
+
+.hint{ font-size:14px; opacity:0.8; }
+
+.bounce{ animation:bounce 2s infinite; }
+@keyframes bounce{
+ 0%,100%{transform:translateY(0);}
+ 50%{transform:translateY(-15px);}
+}
+
+.zoom{ animation:zoom 3s infinite; }
+@keyframes zoom{
+ 0%,100%{transform:scale(1);}
+ 50%{transform:scale(1.05);}
+}
+
+.blink{ animation:blink 5s infinite; }
+@keyframes blink{
+ 0%,90%,100%{transform:scaleY(1);}
+ 95%{transform:scaleY(0.1);}
+}
+
+.popheart{
+ position:absolute;
+ font-size:24px;
+ cursor:pointer;
+ animation:floatUp 6s linear forwards;
+}
+
+#game{ height:200px; position:relative; }
+
+@keyframes floatUp{
+ from{bottom:0;opacity:1;}
+ to{bottom:200px;opacity:0;}
+}
+
+.sign{ margin-top:20px; font-weight:bold; }
+.secret-btn{
+ margin-top:25px;
+ font-size:14px;
+ opacity:0.6;
+ cursor:pointer;
+ padding:10px;
+}
+

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="paper">
+  <h2>Adoption Certificate</h2>
+
+  <p><b>Teddy Name:</b> <span id="cname"></span></p>
+  <p><b>Adopted By:</b> Piuu 💕</p>
+  <p><b>Date:</b> <span id="date"></span></p>
+
+  <p>This teddy promises unlimited hugs, love & loyalty 🧸💖</p>
+
+  <a href="reveal.html" class="btn">Meet Your Teddy</a>
+</div>
+
+<script>
+document.getElementById("cname").innerText =
+  localStorage.getItem("tname");
+document.getElementById("date").innerText =
+  new Date().toDateString();
+</script>
+
+</body>
+</html>

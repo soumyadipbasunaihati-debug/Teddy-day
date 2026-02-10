@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Teddy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" src="bg-music.mp3" loop></audio>
+
+<div class="container">
+  <img src="teddy.png" class="teddy zoom blink">
+
+  <button class="btn" onclick="startLove()">Tap for Love 💖</button>
+
+  <p id="line1"></p>
+  <p id="line2"></p>
+  <p id="line3"></p>
+
+  <h2 id="final" style="display:none;">
+    This teddy… is ME 🥹❤️
+  </h2>
+
+  <h3 id="wish" style="display:none;">
+    Happy Teddy Day, Piuu 🧸💖
+  </h3>
+
+  <h3>Pop each heart to know why I love you 💗</h3>
+  <div id="game"></div>
+  <p id="reason"></p>
+
+  <a href="letter.html" class="btn">Read Letter 💌</a>
+</div>
+
+<script>
+window.onload = function(){
+
+  let reasons=[
+    "You make me feel safe 🧸",
+    "Your smile is my favorite place 💖",
+    "You are my home 🏡",
+    "You are my forever ♾️"
+  ];
+
+  setInterval(()=>{
+    let h=document.createElement("div");
+    h.className="popheart";
+    h.innerText="💗";
+    h.style.left=Math.random()*80+"%";
+
+    h.onclick=()=>{
+      document.getElementById("reason").innerText =
+        reasons[Math.floor(Math.random()*reasons.length)];
+      navigator.vibrate(150);
+      h.remove();
+    };
+
+    document.getElementById("game").appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  },1200);
+}
+
+function startLove(){
+  document.getElementById("music").play();
+  navigator.vibrate(300);
+
+  let texts=[
+    "This teddy thinks about you every day…",
+    "This teddy feels safe only with you…",
+    "This teddy loves you endlessly…"
+  ];
+
+  let i=0;
+  let interval=setInterval(()=>{
+    if(i<texts.length){
+      document.getElementById("line"+(i+1)).innerText=texts[i];
+      navigator.vibrate(120);
+      i++;
+    }else{
+      clearInterval(interval);
+      document.getElementById("final").style.display="block";
+      document.getElementById("wish").style.display="block";
+    }
+  },2200);
+}
+</script>
+
+</body>
+</html>

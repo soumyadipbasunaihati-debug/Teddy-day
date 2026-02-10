@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Letter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="paper">
+  <p>
+    If I were a teddy,<br>
+    I’d sit beside you quietly,<br>
+    hold you close,<br>
+    and never let you feel alone 💖
+  </p>
+
+  <p class="sign">— Forever your Teddy 🐻❤️</p>
+
+  <div class="secret-btn" onclick="secretTap()">
+    tap here 💌
+  </div>
+</div>
+
+<script>
+let taps = 0;
+
+function secretTap(){
+  taps++;
+  navigator.vibrate(80);
+
+  if(taps === 3){
+    alert("Surprise Piuu 💖\nYou are my safest place.");
+    navigator.vibrate([150,80,150]);
+  }
+}
+</script>
+
+</body>
+</html>
